@@ -1,0 +1,37 @@
+project_name: 'nitrop'
+exp_name: '512px'
+model:
+  flashSA: 'none' # choose from [ None, 'Joint_SA']
+  repa_depth: 6
+  caption_max_seq_length: 128
+  resolution: 512
+  patch_size: 16
+  in_channels: 3
+  out_channels: 3
+  attention_head_dim: 48 
+  caption_projection_dim: 1536
+  caption_channels: 2048
+  projector_dim: 2048 
+  z_dims: [768]
+
+training:
+  save_freq: 5000 
+  max_iters: 200000
+  gradient_clip: 1.
+  fm_shift: 4.
+  train_batch_size: 64
+  freq_loss_weight: 1.0
+  use_ema: True
+  resume_from: efficient_diffusion_training/256px/checkpoints/checkpoint-160000
+  
+optimizer:
+  opt_kwargs:
+    lr: 1e-4
+
+dataset:
+  precompute_txt_emb: False
+  precompute_dino_feat: False
+  datasets: [
+            '/data/512_traindata/jDB/mds_latents_dcvae_flant5large/train',
+              '/data/512_traindata/jDB/mds_latents_dcvae_flant5large/valid',
+            ]
