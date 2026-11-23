@@ -13,7 +13,7 @@
 Nitro-P is a VAE-free text-to-image diffusion model that extends Nitro-E into pixel-space generation. Nitro-P adopts a hierarchical semantic-to-pixel architecture, reusing the efficient E-MMDiT design for semantic modeling and coupling it with a lightweight U-Net for direct pixel reconstruction. Trained entirely on public data with AMD Instinct™ MI300X GPUs, and released with open code and checkpoints—including one-step distilled variants—Nitro-P provides a practical, open baseline for efficient pixel-space image generation.
 
 ## 📝 Change Log
-- __[2026.09.30]__: 🔥 Release our pixel-space text-to-image model [Nitro-P](https://github.com/AMD-AGI/Nitro-E/tree/main/Nitro-P) inference code, along with Nitro-P-512px and Nitro-P-1024px and distilled models on [Hugging Face](https://huggingface.co/amd/Nitro-P).
+- __[2026.11.23]__: 🔥 Release our pixel-space text-to-image model [Nitro-P](https://github.com/AMD-AGI/Nitro-E/tree/main/Nitro-P) inference code, along with Nitro-P-512px and Nitro-P-1024px and distilled models on [Hugging Face](https://huggingface.co/amd/Nitro-P).
 
 ## Instruction
 ### Environment
